@@ -1,0 +1,2970 @@
+{
+ "days": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri"
+ ],
+ "periods_per_day": 6,
+ "break_slots": [
+  27
+ ],
+ "rooms": [
+  {
+   "id": "R1",
+   "type": "lecture",
+   "capacity": 50
+  },
+  {
+   "id": "R2",
+   "type": "lecture",
+   "capacity": 50
+  },
+  {
+   "id": "R3",
+   "type": "lecture",
+   "capacity": 50
+  },
+  {
+   "id": "R4",
+   "type": "lecture",
+   "capacity": 50
+  },
+  {
+   "id": "R5",
+   "type": "lecture",
+   "capacity": 25
+  },
+  {
+   "id": "R6",
+   "type": "lecture",
+   "capacity": 25
+  },
+  {
+   "id": "R7",
+   "type": "lecture",
+   "capacity": 25
+  },
+  {
+   "id": "R8",
+   "type": "lecture",
+   "capacity": 25
+  },
+  {
+   "id": "L1",
+   "type": "lab",
+   "capacity": 50
+  },
+  {
+   "id": "L2",
+   "type": "lab",
+   "capacity": 50
+  },
+  {
+   "id": "L3",
+   "type": "lab",
+   "capacity": 25
+  },
+  {
+   "id": "L4",
+   "type": "lab",
+   "capacity": 25
+  },
+  {
+   "id": "L5",
+   "type": "lab",
+   "capacity": 25
+  }
+ ],
+ "sections": [
+  {
+   "id": "S01",
+   "size": 50
+  },
+  {
+   "id": "S02",
+   "size": 50
+  },
+  {
+   "id": "S03",
+   "size": 50
+  },
+  {
+   "id": "S04",
+   "size": 50
+  },
+  {
+   "id": "S05",
+   "size": 50
+  },
+  {
+   "id": "S06",
+   "size": 50
+  },
+  {
+   "id": "S07",
+   "size": 50
+  },
+  {
+   "id": "S08",
+   "size": 50
+  },
+  {
+   "id": "S09",
+   "size": 25
+  },
+  {
+   "id": "S10",
+   "size": 25
+  },
+  {
+   "id": "S11",
+   "size": 25
+  },
+  {
+   "id": "S12",
+   "size": 25
+  },
+  {
+   "id": "S13",
+   "size": 25
+  },
+  {
+   "id": "S14",
+   "size": 25
+  },
+  {
+   "id": "S15",
+   "size": 25
+  },
+  {
+   "id": "S16",
+   "size": 25
+  }
+ ],
+ "teachers": [
+  {
+   "id": "T01",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T02",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T03",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T04",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T05",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T06",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T07",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T08",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T09",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": null
+  },
+  {
+   "id": "T10",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T11",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T12",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T13",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T14",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T15",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T16",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T17",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T18",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": null
+  },
+  {
+   "id": "T19",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T20",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T21",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T22",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T23",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T24",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T25",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T26",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T27",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": null
+  },
+  {
+   "id": "T28",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T29",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T30",
+   "part_time": false,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T31",
+   "part_time": true,
+   "available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    24,
+    25,
+    26,
+    28,
+    29,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T32",
+   "part_time": true,
+   "available": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": true
+   }
+  },
+  {
+   "id": "T33",
+   "part_time": true,
+   "available": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "prefs": {
+    "avoid_first": true,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T34",
+   "part_time": true,
+   "available": [
+    24,
+    25,
+    26,
+    28,
+    29,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  },
+  {
+   "id": "T35",
+   "part_time": true,
+   "available": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    24,
+    25,
+    26,
+    28,
+    29
+   ],
+   "prefs": {
+    "avoid_first": false,
+    "avoid_last": false
+   }
+  }
+ ],
+ "courses": [
+  {
+   "id": "C001",
+   "name": "Course-001",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C002",
+   "name": "Course-002",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C003",
+   "name": "Course-003",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C004",
+   "name": "Course-004",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C005",
+   "name": "Course-005",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C006",
+   "name": "Course-006",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C007",
+   "name": "Course-007",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C008",
+   "name": "Course-008",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C009",
+   "name": "Course-009",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C010",
+   "name": "Course-010",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C011",
+   "name": "Course-011",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C012",
+   "name": "Course-012",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C013",
+   "name": "Course-013",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C014",
+   "name": "Course-014",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C015",
+   "name": "Course-015",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C016",
+   "name": "Course-016",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C017",
+   "name": "Course-017",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C018",
+   "name": "Course-018",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C019",
+   "name": "Course-019",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C020",
+   "name": "Course-020",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C021",
+   "name": "Course-021",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C022",
+   "name": "Course-022",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C023",
+   "name": "Course-023",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C024",
+   "name": "Course-024",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C025",
+   "name": "Course-025",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C026",
+   "name": "Course-026",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C027",
+   "name": "Course-027",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C028",
+   "name": "Course-028",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C029",
+   "name": "Course-029",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C030",
+   "name": "Course-030",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C031",
+   "name": "Course-031",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C032",
+   "name": "Course-032",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C033",
+   "name": "Course-033",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C034",
+   "name": "Course-034",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C035",
+   "name": "Course-035",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C036",
+   "name": "Course-036",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C037",
+   "name": "Course-037",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C038",
+   "name": "Course-038",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C039",
+   "name": "Course-039",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C040",
+   "name": "Course-040",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C041",
+   "name": "Course-041",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C042",
+   "name": "Course-042",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C043",
+   "name": "Course-043",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C044",
+   "name": "Course-044",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C045",
+   "name": "Course-045",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C046",
+   "name": "Course-046",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C047",
+   "name": "Course-047",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C048",
+   "name": "Course-048",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C049",
+   "name": "Course-049",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C050",
+   "name": "Course-050",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C051",
+   "name": "Course-051",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C052",
+   "name": "Course-052",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C053",
+   "name": "Course-053",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C054",
+   "name": "Course-054",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C055",
+   "name": "Course-055",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C056",
+   "name": "Course-056",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C057",
+   "name": "Course-057",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C058",
+   "name": "Course-058",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C059",
+   "name": "Course-059",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C060",
+   "name": "Course-060",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C061",
+   "name": "Course-061",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C062",
+   "name": "Course-062",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C063",
+   "name": "Course-063",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C064",
+   "name": "Course-064",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C065",
+   "name": "Course-065",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C066",
+   "name": "Course-066",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C067",
+   "name": "Course-067",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C068",
+   "name": "Course-068",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C069",
+   "name": "Course-069",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C070",
+   "name": "Course-070",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C071",
+   "name": "Course-071",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C072",
+   "name": "Course-072",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C073",
+   "name": "Course-073",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C074",
+   "name": "Course-074",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C075",
+   "name": "Course-075",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C076",
+   "name": "Course-076",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C077",
+   "name": "Course-077",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C078",
+   "name": "Course-078",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C079",
+   "name": "Course-079",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C080",
+   "name": "Course-080",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C081",
+   "name": "Course-081",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C082",
+   "name": "Course-082",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C083",
+   "name": "Course-083",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C084",
+   "name": "Course-084",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C085",
+   "name": "Course-085",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C086",
+   "name": "Course-086",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C087",
+   "name": "Course-087",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C088",
+   "name": "Course-088",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C089",
+   "name": "Course-089",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C090",
+   "name": "Course-090",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C091",
+   "name": "Course-091",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C092",
+   "name": "Course-092",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C093",
+   "name": "Course-093",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C094",
+   "name": "Course-094",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C095",
+   "name": "Course-095",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C096",
+   "name": "Course-096",
+   "credits": 3,
+   "type": "lab"
+  },
+  {
+   "id": "C097",
+   "name": "Course-097",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C098",
+   "name": "Course-098",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C099",
+   "name": "Course-099",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C100",
+   "name": "Course-100",
+   "credits": 3,
+   "type": "theory"
+  },
+  {
+   "id": "C101",
+   "name": "Course-101",
+   "credits": 3,
+   "type": "theory"
+  }
+ ],
+ "offerings": [
+  {
+   "course": "C001",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T01",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C002",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T02",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C003",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T03",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C004",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T04",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C005",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T05",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C006",
+   "sections": [
+    "S01"
+   ],
+   "teacher": "T06",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C007",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T07",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C008",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T08",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C009",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T09",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C010",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T10",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C011",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T11",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C012",
+   "sections": [
+    "S02"
+   ],
+   "teacher": "T12",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C013",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T13",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C014",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T14",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C015",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T15",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C016",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T16",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C017",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T17",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C018",
+   "sections": [
+    "S03"
+   ],
+   "teacher": "T18",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C019",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T19",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C020",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T20",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C021",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T21",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C022",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T22",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C023",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T23",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C024",
+   "sections": [
+    "S04"
+   ],
+   "teacher": "T24",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C025",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T25",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C026",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T26",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C027",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T27",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C028",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T28",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C029",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T29",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C030",
+   "sections": [
+    "S05"
+   ],
+   "teacher": "T30",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C031",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T31",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C032",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T32",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C033",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T33",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C034",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T34",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C035",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T35",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C036",
+   "sections": [
+    "S06"
+   ],
+   "teacher": "T01",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C037",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T02",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C038",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T03",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C039",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T04",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C040",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T05",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C041",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T06",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C042",
+   "sections": [
+    "S07"
+   ],
+   "teacher": "T07",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C043",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T08",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C044",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T09",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C045",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T10",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C046",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T11",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C047",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T12",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C048",
+   "sections": [
+    "S08"
+   ],
+   "teacher": "T13",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C049",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T14",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C050",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T15",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C051",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T16",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C052",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T17",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C053",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T18",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C054",
+   "sections": [
+    "S09"
+   ],
+   "teacher": "T19",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C055",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T20",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C056",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T21",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C057",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T22",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C058",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T23",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C059",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T24",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C060",
+   "sections": [
+    "S10"
+   ],
+   "teacher": "T25",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C061",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T26",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C062",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T27",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C063",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T28",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C064",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T29",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C065",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T30",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C066",
+   "sections": [
+    "S11"
+   ],
+   "teacher": "T31",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C067",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T32",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C068",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T33",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C069",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T34",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C070",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T35",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C071",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T01",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C072",
+   "sections": [
+    "S12"
+   ],
+   "teacher": "T02",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C073",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T03",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C074",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T04",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C075",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T05",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C076",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T06",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C077",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T07",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C078",
+   "sections": [
+    "S13"
+   ],
+   "teacher": "T08",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C079",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T09",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C080",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T10",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C081",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T11",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C082",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T12",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C083",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T13",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C084",
+   "sections": [
+    "S14"
+   ],
+   "teacher": "T14",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C085",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T15",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C086",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T16",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C087",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T17",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C088",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T18",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C089",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T19",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C090",
+   "sections": [
+    "S15"
+   ],
+   "teacher": "T20",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C091",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T21",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C092",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T22",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C093",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T23",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C094",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T24",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C095",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T25",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C096",
+   "sections": [
+    "S16"
+   ],
+   "teacher": "T26",
+   "sessions": 1,
+   "block": 2
+  },
+  {
+   "course": "C097",
+   "sections": [
+    "S09",
+    "S10"
+   ],
+   "teacher": "T27",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C098",
+   "sections": [
+    "S11",
+    "S12"
+   ],
+   "teacher": "T28",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C099",
+   "sections": [
+    "S13",
+    "S14"
+   ],
+   "teacher": "T29",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C100",
+   "sections": [
+    "S15",
+    "S16"
+   ],
+   "teacher": "T30",
+   "sessions": 2,
+   "block": 1
+  },
+  {
+   "course": "C101",
+   "sections": [
+    "S09",
+    "S11"
+   ],
+   "teacher": "T31",
+   "sessions": 2,
+   "block": 1
+  }
+ ]
+}
